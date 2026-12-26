@@ -9,24 +9,36 @@ metadata:
   name: lukas
   handle: waischbrot
   pronouns: he/him
-  region: de            # Germany
+  region: de
   age: {{AGE}}
+  annotations:
+    note: >-
+      Not really a coder, more someone who solves problems with software.
+      At work, for customers, at uni or on my own servers: different problem,
+      same job. Pick it up, figure it out, ship it.
 spec:
   role: Software Developer @ dmTECH
   education: Computer Science student
-  languages:
-    daily: [rust, kotlin]
-    fluent: [java]      # years of it, written by hand
-    tooling: [python]   # glue for whatever needs gluing
-  infra:
-    containers: docker
-    orchestration: kubernetes
-    homelab: self-managed k8s cluster on hetzner
-  offDuty: [long-distance running, reading]
+  focus:
+    - distributed systems
+    - software architecture
+    - context engineering (AI apps, e.g. risk analysis)
+    - minecraft servers & game design
+  servers: [plunzi.net, moonvale.eu]
+  stack:
+    languages: [rust, kotlin, java, python]
+    frameworks: [spring, gradle]
+    data: [postgres, mongodb, mysql, redis, elasticsearch]
+    messaging: [kafka, rabbitmq]
+    infra: [docker, kubernetes]
+  cluster:
+    distribution: k3s
+    provider: hetzner
 status:
   phase: Building
-  publicRepos: {{REPOS}}
-  followers: {{FOLLOWERS}}
+  commits: {{COMMITS}}
+  pullRequests: {{PRS}}
+  onGitHubSince: {{SINCE}}
   lastSync: {{DATE}}
 ```
 
@@ -38,4 +50,6 @@ $ kubectl logs waischbrot --tail=3
 {{LOGS}}
 ```
 
-<sub>Reach me: <a href="mailto:lukas.bollhoefer@gmx.de">lukas.bollhoefer@gmx.de</a> · this page regenerates itself daily</sub>
+### Reach me
+
+[![Mail](https://img.shields.io/badge/mail-lukas.bollhoefer%40gmx.de-222?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:lukas.bollhoefer@gmx.de)
