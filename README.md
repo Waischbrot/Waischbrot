@@ -10,6 +10,7 @@ metadata:
   handle: waischbrot
   pronouns: he/him
   region: de
+  contact: lukas.bollhoefer@gmx.de
   age: 21
   annotations:
     note: >-
@@ -24,20 +25,15 @@ spec:
     - software architecture
     - context engineering (AI apps, e.g. risk analysis)
     - minecraft servers & game design
-  servers: [plunzi.net, moonvale.eu]
+  minecraft: [plunzi.net, moonvale.eu]
   stack:
-    languages: [rust, kotlin, java, python]
-    frameworks: [spring, gradle]
-    data: [postgres, mongodb, mysql, redis, elasticsearch]
-    messaging: [kafka, rabbitmq]
-    infra: [docker, kubernetes]
-  cluster:
-    distribution: k3s
-    provider: hetzner
+    core: [rust, kotlin, java, spring]
+    scripting: [python]
+    data: [postgres, mongodb, redis, kafka, rabbitmq]
+    runtime: [docker, kubernetes]
+  homelab: self-managed k3s cluster on hetzner
 status:
   phase: Building
-  commits: 1607
-  pullRequests: 15
   onGitHubSince: 2021
   lastSync: 2026-12-26
 ```
@@ -49,7 +45,3 @@ $ kubectl logs waischbrot --tail=3
 ```text
 2026-12-26  idle     nothing public lately, probably cooking
 ```
-
-### Reach me
-
-[![Mail](https://img.shields.io/badge/mail-lukas.bollhoefer%40gmx.de-222?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:lukas.bollhoefer@gmx.de)
