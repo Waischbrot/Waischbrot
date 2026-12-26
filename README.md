@@ -1,79 +1,41 @@
-# 👋 Hey, I'm Lukas, **20** years old
+```console
+$ kubectl get user waischbrot -o yaml
+```
 
-</br>
+```yaml
+apiVersion: humans/v1
+kind: Developer
+metadata:
+  name: lukas
+  handle: waischbrot
+  pronouns: he/him
+  region: de            # Germany
+  age: 21
+spec:
+  role: Software Developer @ dmTECH
+  education: Computer Science student
+  languages:
+    daily: [rust, kotlin]
+    fluent: [java]      # years of it, written by hand
+    tooling: [python]   # glue for whatever needs gluing
+  infra:
+    containers: docker
+    orchestration: kubernetes
+    homelab: self-managed k8s cluster on hetzner
+  offDuty: [long-distance running, reading]
+status:
+  phase: Building
+  publicRepos: 10
+  followers: 13
+  lastSync: 2026-12-26
+```
 
-<p align="left">
-  <a href="https://github.com/Waischbrot/Waischbrot">
-    <img src="https://komarev.com/ghpvc/?username=waischbrot" alt="page views" />
-  </a>
-  <a href="https://waischbrot.de">
-    <img alt="Website" src="https://img.shields.io/badge/website-down-red">
-  </a>
-  <a href="https://www.debian.org/">
-    <img alt="Debian" src="https://img.shields.io/badge/System-Debian-informational?style=flat&logo=debian&color=FCC624">
-  </a>
-  <a href="https://github.com/Waischbrot">
-    <img alt="GitHub followers" src="https://img.shields.io/github/followers/Waischbrot?style=flat&logo=github">
-  </a>
-</p>
+```console
+$ kubectl logs waischbrot --tail=3
+```
 
-- &nbsp;I'm working at **[dmTech]**
-- &nbsp;Studying applied computer science
-- &nbsp;I like to talk about **Java**, **Kotlin**, and **web apps**
-- &nbsp;In my free time, I enjoy **long-distance running** and **reading**
+```text
+2026-12-26  idle     nothing public lately, probably cooking
+```
 
-## Favorite Tools:
-> I have used many different tools, but these are the ones i like most :)
-
-</br>
-<a href="https://www.java.com">
-    <img src="https://skillicons.dev/icons?i=java" alt="java">
-</a>
-<a href="https://kotlinlang.org">
-    <img src="https://skillicons.dev/icons?i=kotlin" alt="kotlin">
-</a>
-<a href="https://gradle.org">
-    <img src="https://skillicons.dev/icons?i=gradle" alt="gradle">
-</a>
-<a href="https://spring.io">
-    <img src="https://skillicons.dev/icons?i=spring" alt="spring">
-</a>
-<a href="https://www.rust-lang.org">
-    <img src="https://skillicons.dev/icons?i=rust" alt="rust">
-</a>
-</br>
-<a href="https://www.mysql.com">
-    <img src="https://skillicons.dev/icons?i=mysql" alt="mysql">
-</a>
-<a href="https://www.postgresql.org">
-    <img src="https://skillicons.dev/icons?i=postgres" alt="postgres">
-</a>
-<a href="https://www.mongodb.com">
-    <img src="https://skillicons.dev/icons?i=mongodb" alt="mongodb">
-</a>
-<a href="https://www.elastic.co">
-    <img src="https://skillicons.dev/icons?i=elasticsearch" alt="elasticsearch">
-</a>
-</br>
-<a href="https://redis.io">
-    <img src="https://skillicons.dev/icons?i=redis" alt="redis">
-</a>
-<a href="https://kafka.apache.org">
-    <img src="https://skillicons.dev/icons?i=kafka" alt="kafka">
-</a>
-<a href="https://graphql.org">
-    <img src="https://skillicons.dev/icons?i=graphql" alt="graphql">
-</a>
-
-## Contact me:
-> In case you have any questions / requests!
-
-</br>
-<a href="mailto:lukas.bollhoefer@gmx.de" target="_blank" rel="noopener noreferrer"> <img src="https://img.shields.io/static/v1?message=lukas.bollhoefer@gmx.de&logo=maildotru&label=&color=4CAF50&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="mail logo"  /></a>
-</br>
-</br>
-<img width="450" alt="GIF" src="https://github.com/Waischbrot/Waischbrot/blob/main/assets/contact_me.gif">
-
-[dmTech]: https://www.dmtech.tech/ "dmTech"
-[portfolio]: https://waischbrot.net "My Portfolio"
-[issues page]: https://github.com/Waischbrot/Waischbrot/issues "Waischbrot/issues"
+<sub>Reach me: <a href="mailto:lukas.bollhoefer@gmx.de">lukas.bollhoefer@gmx.de</a> · this page regenerates itself daily</sub>
