@@ -35,7 +35,7 @@ spec:
 status:
   phase: Building
   onGitHubSince: 2021
-  lastSync: 2026-12-27
+  lastSync: 2026-12-28
 ```
 
 ```console
@@ -43,7 +43,7 @@ $ kubectl logs waischbrot --tail=3
 ```
 
 ```text
+2026-12-26  push     Waischbrot/Waischbrot
 2026-12-26  push     Waischbrot/stuv-karlsruhe
-2026-12-26  push     Waischbrot/Waischbrot
-2026-12-26  push     Waischbrot/Waischbrot
+2026-12-26  push     Waischbrot/stuv-karlsruhe
 ```
