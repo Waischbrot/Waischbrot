@@ -35,7 +35,7 @@ spec:
 status:
   phase: Building
   onGitHubSince: 2021
-  lastSync: 2026-12-31
+  lastSync: 2027-01-01
 ```
 
 ```console
